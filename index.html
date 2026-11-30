@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4U Host - Powerful Hosting For Your Dream Website</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Local Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================================================
+       1. HEADER & HERO SECTION
+       =================================================== -->
+  <header class="hero-section" id="home">
+    <!-- Hero Curved Blue Background Shape -->
+    <div class="hero-bg-svg" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 960" preserveAspectRatio="none">
+        <path d="M 0,0 L 1920,0 L 1920,160 C 1850,450 1720,730 1520,865 C 1370,940 1200,955 1040,920 C 740,855 350,660 0,405 Z" fill="#43eee4" />
+        <path d="M 0,0 L 1920,0 L 1920,110 C 1830,420 1700,700 1500,835 C 1355,910 1190,925 1030,890 C 735,830 345,635 0,384 Z" fill="#2b3990" />
+      </svg>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg pt-4">
+      <div class="container">
+        <!-- Brand Logo -->
+        <a class="navbar-brand d-flex flex-column text-decoration-none lh-1" href="#home">
+          <span class="fs-1 fw-bolder text-cyan">4U</span>
+          <span class="fs-5 fw-bold text-white">Host</span>
+        </a>
+
+        <!-- Mobile Toggler -->
+        <button class="navbar-toggler border-white text-white" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars text-white"></i>
+        </button>
+
+        <!-- Navbar Menu -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link active text-cyan fw-semibold" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white fw-semibold" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white fw-semibold" href="#pricing">Hosting</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white fw-semibold" href="#domain">Domain</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white fw-semibold" href="#contact">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Cart & Sign In -->
+          <div class="d-flex align-items-center gap-4">
+            <a href="#cart" class="cart-wrap" aria-label="Cart">
+              <span class="cart-badge">0</span>
+              <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+            <a href="#signin" class="text-white text-decoration-none fw-semibold">Sign In</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Content -->
+    <div class="container hero-content py-5">
+      <div class="row align-items-center">
+        <!-- Left Hero Copy -->
+        <div class="col-lg-6 col-12 ps-lg-2">
+          <h1 class="hero-title-prefix">Powerful</h1>
+          <h2 class="hero-title-main">HOSTING</h2>
+          <h3 class="hero-title-sub">Your dream website</h3>
+
+          <!-- Hero Buttons -->
+          <div class="d-flex flex-wrap gap-3 mb-5">
+            <a href="#pricing" class="btn btn-cyan rounded-pill px-4 py-2">Get Stared</a>
+            <a href="#contact" class="btn btn-light-pill rounded-pill px-4 py-2">Contact Us</a>
+          </div>
+
+          <!-- Hero Slider Dots (Bottom-Left on white area) -->
+          <div class="slider-dots">
+            <button class="slider-dot-btn slider-dot-cyan" aria-label="Slide 1"></button>
+            <button class="slider-dot-btn slider-dot-dark" aria-label="Slide 2">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Hero Server Image & No. 1 Badge -->
+        <div class="col-lg-6 col-12 text-center text-lg-end pe-lg-3 mt-4 mt-lg-0">
+          <div class="position-relative d-inline-block">
+            <img src="images/hero_servers.png" alt="Hosting Servers" class="hero-server-img img-fluid">
+            <div class="badge-no1 position-absolute rounded-circle d-flex align-items-center justify-content-center text-white fw-bold">No .1</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================
+       2. DOMAIN SEARCH SECTION (Next Section)
+       =================================================== -->
+  <section class="py-5" id="domain">
+    <div class="container text-center">
+      <h2 class="display-6 fw-bold text-darkblue mb-4">all starts with <span class="text-cyan">a domain</span></h2>
+
+      <!-- Domain Search Card -->
+      <div class="bg-white shadow-sm p-4 p-md-5 mx-auto rounded-3 border" style="max-width: 980px;">
+        <!-- Search Input -->
+        <form class="position-relative mb-4">
+          <input type="text" class="form-control rounded-3 py-3 px-3 bg-light border" placeholder="Search Domain" aria-label="Search Domain">
+          <button type="submit" class="btn position-absolute top-50 end-0 translate-middle-y me-3 border-0 bg-transparent text-secondary" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </form>
+
+        <!-- Domain Price List -->
+        <div class="row text-center align-items-center g-3">
+          <div class="col-6 col-md-2 text-md-start">
+            <h6 class="fw-bold text-darkblue mb-1">Domain</h6>
+            <h6 class="fw-bold text-darkblue mb-0">Per Year</h6>
+          </div>
+          <div class="col-6 col-md-2">
+            <div class="fw-semibold">.com.</div>
+            <div class="fw-bold text-darkblue">$20.99</div>
+            <div class="fw-bold text-darkblue">$1.99</div>
+          </div>
+          <div class="col-6 col-md-2">
+            <div class="fw-semibold">.net</div>
+            <div class="fw-bold text-darkblue">$15.99</div>
+          </div>
+          <div class="col-6 col-md-2">
+            <div class="fw-semibold">.org</div>
+            <div class="fw-bold text-darkblue">$10.99</div>
+          </div>
+          <div class="col-6 col-md-1">
+            <div class="fw-semibold">.info</div>
+            <div class="fw-bold text-darkblue">$4.99</div>
+          </div>
+          <div class="col-6 col-md-1">
+            <div class="fw-semibold">.co</div>
+            <div class="fw-bold text-darkblue">$9.99</div>
+          </div>
+          <div class="col-6 col-md-2">
+            <div class="fw-semibold">.in</div>
+          </div>
+        </div>
+
+        <!-- See Button -->
+        <div class="mt-4">
+          <button type="button" class="btn btn-cyan rounded-pill px-5 py-2">See</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================
+       3. FEATURES SECTION ("We guarantee to quality")
+       =================================================== -->
+  <section class="py-5" id="features">
+    <div class="container text-center">
+      <h2 class="display-6 fw-bold text-darkblue mb-2">We guarantee <span class="text-cyan">to quality</span></h2>
+      <p class="text-muted mb-5">ea commodo consequat. Duis aute irure dolor in reprehenderit</p>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Feature 1: Website Faster -->
+        <div class="col-lg-3 col-md-6 col-12">
+          <div class="h-100 d-flex flex-column align-items-center">
+            <img src="images/icon_faster.png" alt="Your Website Faster" class="feature-icon mb-3">
+            <h5 class="fw-bold text-dark mb-2">Your Website Faster</h5>
+            <p class="text-muted small mb-4">dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.*</p>
+            <a href="#about" class="btn btn-cyan rounded-pill px-4 mt-auto">Read More</a>
+          </div>
+        </div>
+
+        <!-- Feature 2: SSD Drives -->
+        <div class="col-lg-3 col-md-6 col-12">
+          <div class="h-100 d-flex flex-column align-items-center">
+            <img src="images/icon_ssd.png" alt="SSD Drives" class="feature-icon mb-3">
+            <h5 class="fw-bold text-dark mb-2">SSD Drives</h5>
+            <p class="text-muted small mb-4">dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.*</p>
+            <a href="#about" class="btn btn-dark-blue rounded-pill px-4 mt-auto">Read More</a>
+          </div>
+        </div>
+
+        <!-- Feature 3: Highest Data Security -->
+        <div class="col-lg-3 col-md-6 col-12">
+          <div class="h-100 d-flex flex-column align-items-center">
+            <img src="images/icon_security.png" alt="Highest Data Security" class="feature-icon mb-3">
+            <h5 class="fw-bold text-dark mb-2">Highest Data Security</h5>
+            <p class="text-muted small mb-4">dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.*</p>
+            <a href="#about" class="btn btn-cyan rounded-pill px-4 mt-auto">Read More</a>
+          </div>
+        </div>
+
+        <!-- Feature 4: Guarantee -->
+        <div class="col-lg-3 col-md-6 col-12">
+          <div class="h-100 d-flex flex-column align-items-center">
+            <img src="images/icon_guarantee.png" alt="Guarantee" class="feature-icon mb-3">
+            <h5 class="fw-bold text-dark mb-2">guarantee</h5>
+            <p class="text-muted small mb-4">dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.*</p>
+            <a href="#about" class="btn btn-cyan rounded-pill px-4 mt-auto">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================
+       4. PRICING SECTION
+       =================================================== -->
+  <section class="py-5" id="pricing">
+    <div class="container text-center">
+      <h2 class="display-6 fw-bold text-darkblue mb-2">Check Out Awesome Plans,<br><span class="text-cyan">Order Now</span></h2>
+      <p class="text-muted mb-5">dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.*</p>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Card 1: Shared Hosting -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="bg-white border-cyan rounded-0 h-100 p-4 d-flex flex-column">
+            <h4 class="fw-bold text-darkblue mb-3">Shared Hosting</h4>
+            <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+              <small class="fw-bold text-secondary">STARTING</small>
+              <h2 class="display-5 fw-bold mb-0 text-dark">$9</h2>
+              <small class="fw-bold text-secondary text-start lh-1">PER<br>MONTH</small>
+            </div>
+            <div>
+              <span class="badge border text-secondary rounded-pill px-4 py-2 fw-normal mb-3">Personal use</span>
+            </div>
+            <ul class="list-unstyled my-3 text-secondary">
+              <li class="py-1">Unlimited</li>
+              <li class="py-1">projects</li>
+              <li class="py-1">24/7 support</li>
+              <li class="py-1">Personal use</li>
+              <li class="py-1">Unlimited</li>
+              <li class="py-1">projects</li>
+              <li class="py-1">24/7 support</li>
+            </ul>
+            <div class="mt-auto pt-3">
+              <a href="#contact" class="btn btn-cyan rounded-pill px-4">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Reseller Hosting (Featured) -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="bg-white border-darkblue rounded-0 h-100 p-4 d-flex flex-column">
+            <h4 class="fw-bold text-cyan mb-3">Reseller Hosting</h4>
+            <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+              <small class="fw-bold text-secondary">STARTING</small>
+              <h2 class="display-5 fw-bold mb-0 text-darkblue">$9</h2>
+              <small class="fw-bold text-secondary text-start lh-1">PER<br>MONTH</small>
+            </div>
+            <div>
+              <span class="badge border text-secondary rounded-pill px-4 py-2 fw-normal mb-3">Personal use</span>
+            </div>
+            <ul class="list-unstyled my-3 text-secondary">
+              <li class="py-1">Unlimited</li>
+              <li class="py-1">projects</li>
+              <li class="py-1">24/7 support</li>
+              <li class="py-1">Personal use</li>
+              <li class="py-1">Unlimited</li>
+              <li class="py-1">projects</li>
+              <li class="py-1">24/7 support</li>
+            </ul>
+            <div class="mt-auto pt-3">
+              <a href="#contact" class="btn btn-dark-blue rounded-pill px-4">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Dedicated Servers -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="bg-white border-cyan rounded-0 h-100 p-4 d-flex flex-column">
+            <h4 class="fw-bold text-darkblue mb-3">Dedicated Servers</h4>
+            <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+              <small class="fw-bold text-secondary">STARTING</small>
+              <h2 class="display-5 fw-bold mb-0 text-dark">$9</h2>
+              <small class="fw-bold text-secondary text-start lh-1">PER<br>MONTH</small>
+            </div>
+            <div>
+              <span class="badge border text-secondary rounded-pill px-4 py-2 fw-normal mb-3">Personal use</span>
+            </div>
+            <ul class="list-unstyled my-3 text-secondary">
+              <li class="py-1">Unlimited</li>
+              <li class="py-1">projects</li>
+              <li class="py-1">24/7 support</li>
+              <li class="py-1">Personal use</li>
+              <li class="py-1">Unlimited</li>
+              <li class="py-1">projects</li>
+              <li class="py-1">24/7 support</li>
+            </ul>
+            <div class="mt-auto pt-3">
+              <a href="#contact" class="btn btn-cyan rounded-pill px-4">Buy Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================
+       5. ABOUT COMPANY SECTION
+       =================================================== -->
+  <section class="py-5" id="about">
+    <div class="container text-center">
+      <h2 class="display-6 fw-bold text-darkblue mb-3">About <span class="text-cyan">Comapny</span></h2>
+
+      <div class="my-4">
+        <img src="images/about_illustration.png" alt="About Company" class="img-fluid" style="max-width: 550px;">
+      </div>
+
+      <p class="text-muted mx-auto mb-4" style="max-width: 860px; line-height: 1.8;">
+        when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now
+      </p>
+
+      <div>
+        <a href="#contact" class="btn btn-dark-blue rounded-pill px-5 py-2">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================
+       6. CONTACT US SECTION
+       =================================================== -->
+  <section class="py-5" id="contact">
+    <div class="container">
+      <h2 class="display-6 fw-bold text-darkblue text-center mb-5">Contact <span class="text-cyan">Us</span></h2>
+
+      <div class="mx-auto" style="max-width: 760px;">
+        <form id="contactForm">
+          <div class="mb-3">
+            <input type="text" class="form-control rounded-pill py-3 px-4 contact-input" placeholder="Name" required>
+          </div>
+          <div class="mb-3">
+            <input type="tel" class="form-control rounded-pill py-3 px-4 contact-input" placeholder="Phone number" required>
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control rounded-pill py-3 px-4 contact-input" placeholder="Your Email" required>
+          </div>
+          <div class="mb-4">
+            <textarea class="form-control rounded-4 p-4 contact-input" rows="6" placeholder="Message" required></textarea>
+          </div>
+          <div class="text-center">
+            <button type="submit" class="btn btn-dark-blue rounded-pill px-5 py-3">Submit Now</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================
+       7. FOOTER SECTION
+       =================================================== -->
+  <footer class="bg-footer py-5 text-white" id="footer">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Column 1: Choose -->
+        <div class="col-lg-3 col-md-6 col-12">
+          <h5 class="fw-bold mb-3">Choose.</h5>
+          <p class="text-white-50">
+            Commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+          </p>
+        </div>
+
+        <!-- Column 2: Get Support -->
+        <div class="col-lg-3 col-md-6 col-12">
+          <h5 class="fw-bold mb-3">Get Support.</h5>
+          <ul class="list-unstyled text-white-50">
+            <li class="mb-2">
+              <i class="fa-solid fa-location-dot me-2 text-white"></i> Address : Loram Ipsum
+            </li>
+            <li class="mb-2">
+              <i class="fa-solid fa-phone me-2 text-white"></i> Call : +01 1234567890
+            </li>
+            <li class="mb-2">
+              <i class="fa-solid fa-envelope me-2 text-white"></i> Email : demo@gmail.com
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Company Links -->
+        <div class="col-lg-3 col-md-6 col-12">
+          <h5 class="fw-bold mb-3">Company.</h5>
+          <ul class="list-unstyled footer-links">
+            <li class="mb-2"><a href="#home">Home</a></li>
+            <li class="mb-2"><a href="#about">About</a></li>
+            <li class="mb-2"><a href="#domain">Domain</a></li>
+            <li class="mb-2"><a href="#pricing">Hosting</a></li>
+            <li class="mb-2"><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Services -->
+        <div class="col-lg-3 col-md-6 col-12">
+          <h5 class="fw-bold mb-3">Services.</h5>
+          <p class="text-white-50">
+            Commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+          </p>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="text-center text-white-50 pt-4 mt-5 border-top border-secondary">
+        &copy; 2020 All Rights Reserved. Design by Free Html Templates
+      </div>
+    </div>
+  </footer>
+
+  <!-- Local Bootstrap JS (for navbar toggle) -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
